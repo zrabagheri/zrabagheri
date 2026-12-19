@@ -1,26 +1,24 @@
-# Hi there, I'm Zahra Bagheri 👋
+# Zahra Bagheri
 
-**M.Sc. in Biomedical Engineering (Bioelectric)** · Machine Learning researcher in AI for Healthcare & Neuroscience
+Biomedical engineer (MSc) with a background in applied mathematics. I work on machine learning for health data, and mostly on one question: does a model's reported performance hold up for new patients? My projects look at validation, calibration, data leakage and label bias in ECG, wearable, survey and imaging data.
 
-I'm passionate about medical image analysis, machine learning, and the intersection of AI and healthcare. My work focuses on **clinical risk prediction**, **representation learning**, and **computational neuroscience**.
+I am looking for a PhD position starting in 2027 in machine learning or statistics for health data.
 
-## 🛠 Skills & Tools
+## Research code
 
-- **Languages & libraries:** Python (NumPy, Pandas, SciPy, Matplotlib, scikit-learn)
-- **Machine learning:** survival analysis (Cox PH, elastic-net), classical ML (SVM, Random Forest), multimodal fusion (CCA), deep learning for medical imaging
-- **Model validation:** calibration, temporal external validation, decision curve analysis, data leakage prevention
-- **Domains:** clinical risk prediction (NHANES), physiological signals (HRV), MRI/PET analysis, Alzheimer's detection
-- **Workflow:** Git/GitHub, Jupyter Notebooks
+| Project | What it is | Status |
+|---|---|---|
+| [ecg-leakage-mitbih](https://github.com/zrabagheri/ecg-leakage-mitbih) | Five sources of data leakage in MIT-BIH heartbeat classification, measured one at a time across four model families | Submitted |
+| [hrv-leakage-benchmark](https://github.com/zrabagheri/hrv-leakage-benchmark) | Heart rate, personal calibration and protocol-order confounding in wrist-worn stress detection | Under review · [SSRN preprint](https://doi.org/10.2139/ssrn.7731223) |
+| [hidden-ckd-screening](https://github.com/zrabagheri/hidden-ckd-screening) | Correcting diagnosis-label bias in screening for undiagnosed chronic kidney disease (NHANES 2001–2018) | Submitted |
+| [nhanes-mortality-risk-model](https://github.com/zrabagheri/nhanes-mortality-risk-model) | Compact 10-year mortality risk model with temporal validation, calibration and decision curve analysis | Under review |
+| [qml-iomt-leakage](https://github.com/zrabagheri/qml-iomt-leakage) | Privacy-preserving quantum machine learning for intrusion detection in healthcare networks | Accepted, IEEE ISDFS 2027 |
+| [multimodal-Alzheimer-detection-MRI-PET-CCA](https://github.com/zrabagheri/multimodal-Alzheimer-detection-MRI-PET-CCA) | MRI and PET feature fusion for Alzheimer's classification (MSc thesis) | [Published](https://doi.org/10.83303/istam.2026.1256165) |
 
-## 📌 Featured Projects
+## Methods I use
 
-| Project | Description |
-|---|---|
-| [Mortality Risk Prediction (NHANES)](https://github.com/zrabagheri/nhanes-mortality-risk-model) | 10-year all-cause mortality model using Cox elastic-net, with temporal external validation and decision curve analysis |
-| [HRV Leakage Benchmark](https://github.com/zrabagheri/hrv-leakage-benchmark) | Benchmarking the effect of data leakage on heart rate variability (HRV) models |
-| [Multimodal Alzheimer's Detection](https://github.com/zrabagheri/multimodal-Alzheimer-detection-MRI-PET-CCA) | Alzheimer's classification from MRI and PET using texture and shape features, CCA-based fusion, and SVM |
-| [Credit Card Fraud Detection](https://github.com/zrabagheri/credit-card-fraud-detection) | Imbalanced classification with SMOTE and Random Forest |
+Python (NumPy, pandas, SciPy, scikit-learn, lifelines) · survival analysis (Cox, elastic net) · calibration and decision curve analysis · patient-level and temporal validation · leakage audits · federated learning and differential privacy
 
-## 📫 How to reach me
+## Contact
 
-[zra.bagherii@gmail.com](mailto:zra.bagherii@gmail.com)
+[zra.bagherii@gmail.com](mailto:zra.bagherii@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zahra-bagheri1016) · ORCID [0009-0000-9477-678X](https://orcid.org/0009-0000-9477-678X)
